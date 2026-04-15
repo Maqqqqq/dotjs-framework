@@ -1,5 +1,10 @@
 # DotJS Monorepo
 
+## Authors
+- Markus Stamm
+- Anders Mait Alberg
+- Erik Allas
+
 - The runtime lives in `framework/` with full documentation in `framework/README.md`.
 - Example usage resides under `example/`.
 
