@@ -1,0 +1,16 @@
+{
+  "name": "frontend-framework",
+  "version": "1.0.0",
+  "description": "Frontend Framework",
+  "private": true,
+  "workspaces": [
+    "framework/runtime"
+  ],
+  "scripts": {
+    "dev": "http-server . -a 127.0.0.1 -p 4173 -c-1",
+    "build": "echo \"Build step not implemented yet\""
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

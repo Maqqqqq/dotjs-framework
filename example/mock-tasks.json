@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "text": "Wake up",
+      "completed": true,
+      "important": true
+    },
+    {
+      "id": 2,
+      "text": "Sleep another 5 minutes",
+      "completed": false,
+      "important": true
+    },
+    {
+      "id": 3,
+      "text": "Wake up for real",
+      "completed": false,
+      "important": false
+    }
+  ]
+}
